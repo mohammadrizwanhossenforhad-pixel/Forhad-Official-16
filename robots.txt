@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohammadrizwanhossenforhad-pixel.github.io/Forhad-Official-16/sitemap.xml
