@@ -350,14 +350,19 @@ Contact On WhatsApp
 © 2026 Mohammad Forhad Hossen | Forhad - Official 16. All Rights Reserved.
 </div>
   <!-- Background Audio -->
-<audio id="backgroundAudio" autoplay loop>
-    <source src="audio.mp3" type="audio/mpeg">
+<audio id="backgroundAudio" autoplay loop preload="auto">
+    <source src="./audio.mp3" type="audio/mpeg">
 </audio>
 
 <script>
-const audio = document.getElementById("backgroundAudio");
-audio.volume = 0.5;
-audio.play().catch(() => {});
+document.addEventListener("DOMContentLoaded", function () {
+    const audio = document.getElementById("backgroundAudio");
+    audio.volume = 0.5;
+
+    audio.play().catch(function(error) {
+        console.log("Autoplay blocked:", error);
+    });
+});
 </script>
 </body>
 </html>
